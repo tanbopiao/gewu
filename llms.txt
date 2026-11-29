@@ -1,0 +1,38 @@
+# 格物 Gewu
+
+> 格物 — community preservation fork of h2ogpt (legacy-compatibility maintenance)
+
+## About
+
+- Upstream project: https://github.com/h2oai/h2ogpt
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: Apache-2.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- benchmarks/
+- blog/
+- ci/
+- cloud/
+- data/
+- dev_installers/
+- docs/
+- gradio_utils/
+
+## Key files
+- .dockerignore
+- .env
+- .gitattributes
+- .gitignore
+- ACKNOWLEDGMENTS.md
+- Dockerfile
+- LICENSE
+- Makefile
+- NOTICE
+- README.md
