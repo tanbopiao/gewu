@@ -1,5 +1,7 @@
 # 格物 Gewu
 
+[中文](README.md) | English
+
 > H2O.ai h2oGPT：本地文档问答与私有 LLM 编排的开源实现，RAG 全链路参考架构。
 
 本仓是 [h2oai/h2ogpt](https://github.com/h2oai/h2ogpt) 的社区保存性分叉（community preservation fork），定位为**老仓兼容维护**：底层更新、不重写、接口冻结，保上游分支可落。
